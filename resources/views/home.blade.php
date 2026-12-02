@@ -6,7 +6,7 @@
 <h2>What We Offer</h2>
 <div class="grid">
     <div class="offering-card">
-        <h4>Website Building and Maintance</h4>
+        <h4>Websites</h4>
         <p>Includes deploying, hosting, and maintaining the site.</p>
     </div>
     <div class="offering-card">
@@ -22,7 +22,7 @@
         <p>Includes guidance on planning, designing, and implementating software</p>
     </div>
     <div class="offering-card">
-        <h4>Software Tools and Offerings</h4>
+        <h4>Software Tools</h4>
         <p>Tools built by the company such as a city plan AI automated review tool</p>
     </div>
     <div class="offering-card">
