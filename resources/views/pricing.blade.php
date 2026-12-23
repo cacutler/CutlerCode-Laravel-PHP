@@ -19,7 +19,7 @@
         <p>Custom full-stack web applications built for reliability, speed, and clean user workflows.</p>
         <ul>
             <li>Single-Purpose / Starter MVP: Starting at $2,000</li>
-            <li>Small Business Custom App: Starting at $1,500+ (scoped by milestone)</li>
+            <li>Small Business Custom App: Starting at $2,500+ (scoped by milestone)</li>
             <li>Full-Stack Architecture: Custom front-end interface, back-end API/server logic, and database setup</li>
             <li>Hosting & Maintenance: Optional $75/month base plan covering server hosting, database backups, and routine bug/dependency updates (cloud/API usage billed at cost if exceeded)</li>
         </ul>
