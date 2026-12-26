@@ -11,7 +11,7 @@
     </div>
     <div class="offering-card">
         <h4>Web Applications</h4>
-        <p>Includes deploying/publishing, hosting, and maintaining the web applications</p>
+        <p>Includes deploying, hosting, and maintaining the web applications</p>
     </div>
     <div class="offering-card">
         <h4>Mobile Applications</h4>
