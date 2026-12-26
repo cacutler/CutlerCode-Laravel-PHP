@@ -2,14 +2,14 @@
 @section('title', 'Pricing')
 @section('content')
 <h1>Pricing</h1>
-<p>Software development & consulting starts at $65/hour (currently offering a $50/hour introductory rate for select new clients), and IT support starts at $45/hour. Hourly billing applies to ongoing updates, custom consulting, and projects with evolving scopes.</p>
+<p>Software development & consulting starts at $65/hour (currently offering a $50/hour introductory rate for select new clients), and IT support starts at $55/hour (currently offering a $40/hour introductory rate fro select new clients). Hourly billing applies to ongoing updates, custom consulting, and projects with evolving scopes.</p>
 <div class="grid">
     <div class="pricing-card">
         <h3>Websites</h3>
         <p>Modern, responsive websites designed to help individuals and small businesses stand out online.</p>
         <ul>
-            <li>Landing Page / Starter Site: Starting at $650 (1–2 pages, mobile-friendly design, contact form)</li>
-            <li>Small Business Website: Starting at $850 (up to 5 pages, custom theme & branding, basic SEO setup)</li>
+            <li>Landing Page / Starter Site: Starting at $1,000 (1–2 pages, mobile-friendly design, contact form)</li>
+            <li>Small Business Website: Starting at $2,000 (up to 5 pages, custom theme & branding, basic SEO setup)</li>
             <li>Scope & Revisions: Includes initial copy/content integration and up to 2 rounds of revisions</li>
             <li>Hosting & Maintenance: Optional $50/month plan covering hosting, uptime monitoring, security updates, and minor text/image edits (up to 1 hour/month)</li>
         </ul>
@@ -18,8 +18,8 @@
         <h3>Web Applications</h3>
         <p>Custom full-stack web applications built for reliability, speed, and clean user workflows.</p>
         <ul>
-            <li>Single-Purpose / Starter MVP: Starting at $2,000</li>
-            <li>Small Business Custom App: Starting at $2,500+ (scoped by milestone)</li>
+            <li>Single-Purpose / Starter MVP: Starting at $2,500</li>
+            <li>Small Business Custom App: Starting at $5,000+ (scoped by milestone)</li>
             <li>Full-Stack Architecture: Custom front-end interface, back-end API/server logic, and database setup</li>
             <li>Hosting & Maintenance: Optional $75/month base plan covering server hosting, database backups, and routine bug/dependency updates (cloud/API usage billed at cost if exceeded)</li>
         </ul>
@@ -29,7 +29,7 @@
         <p>Cross-platform and native mobile apps built for iOS and Android.</p>
         <ul>
             <li>Starter / Companion App: Starting at $3,500</li>
-            <li>Custom Business App: Starting at $2,000+ (scoped by milestone)</li>
+            <li>Custom Business App: Starting at $7,000+ (scoped by milestone)</li>
             <li>Cross-Platform Development: Single codebase for iOS and Android using Flutter or React Native</li>
             <li>Native Development: Platform-specific performance using Swift / SwiftUI (iOS) and Kotlin / Jetpack Compose (Android)</li>
         </ul>
@@ -38,7 +38,7 @@
         <h3>Software Consulting</h3>
         <p>Technical guidance to help you plan, integrate, and improve your software systems.</p>
         <ul>
-            <li>Rate: Starting at $45/hour ($40/hour introductory rate)</li>
+            <li>Rate: Starting at $75/hour ($60/hour introductory rate)</li>
             <li>Architecture & Planning: System design, tech stack selection, and MVP roadmapping</li>
             <li>Integrations & Automation: Connecting third-party APIs, automating workflows, and reducing manual data entry</li>
             <li>Cloud & Optimization: Cloud setup/migration, performance tuning, and DevOps workflow improvements</li>
@@ -56,14 +56,14 @@
         <h3>IT Services</h3>
         <p>Patient, reliable hands-on tech help for everyday computer, network, and device tasks.</p>
         <ul>
-            <li>Rate: Starting at $45/hour (1-hour minimum for on-site visits)</li>
+            <li>Rate: Starting at $55/hour (1-hour minimum for on-site visits)</li>
             <li>Device & Printer Setup: Computer setup, printer connections, and driver installations</li>
             <li>System Upkeep: Operating system updates, storage cleanup, and cloud/external backups</li>
             <li>1-on-1 Tech Coaching: Guided help with everyday computer skills, settings, software tools, and productivity shortcuts</li>
         </ul>
     </div>
 </div>
-<p id="footnote">All of these rates and plans are subject to specific needs and negotiations, but will generally be close to the starting prices and rates specified above.</p>
+<p id="footnote">All of these rates and plans are subject to specific needs and negotiations, but will generally start at the starting prices and rates specified above.</p>
 <style>
     .grid {
         display: grid;
